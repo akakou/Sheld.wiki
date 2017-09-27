@@ -7,7 +7,7 @@
 * Docker
   * Node.js
   * Git
-  * Grid DB
+  * Mongo DB
   * Vuls
 
 ## ShelRepo
